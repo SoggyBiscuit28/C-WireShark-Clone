@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #ifndef CSHARK_DECODER_H
 #define CSHARK_DECODER_H
 
@@ -43,4 +42,3 @@ layer4_result_t decoder_udp(const u_char *data, size_t length, char *summary_buf
 void decoder_print_payload_summary(const layer4_result_t *l4_result, char *summary_buffer, size_t summary_size, size_t preview_length);
 
 #endif /* CSHARK_DECODER_H */
-//############## LLM Generated Code Ends ################

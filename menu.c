@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #define _DEFAULT_SOURCE
 
 #include "menu.h"
@@ -64,4 +63,3 @@ void menu_run(const char *interface_name) {
         }
     }
 }
-//############## LLM Generated Code Ends ################

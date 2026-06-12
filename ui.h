@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #ifndef CSHARK_UI_H
 #define CSHARK_UI_H
 
@@ -10,4 +9,3 @@ void ui_print_banner(void);
 int ui_select_interface(char interface_name[PCAP_BUF_SIZE]);
 
 #endif /* CSHARK_UI_H */
-//############## LLM Generated Code Ends ################

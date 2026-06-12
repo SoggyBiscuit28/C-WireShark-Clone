@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #ifndef CSHARK_CAPTURE_H
 #define CSHARK_CAPTURE_H
 
@@ -15,4 +14,3 @@ const capture_session_t *capture_get_session(void);
 int capture_has_session_data(void);
 
 #endif /* CSHARK_CAPTURE_H */
-//############## LLM Generated Code Ends ################

@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #define _DEFAULT_SOURCE
 
 #include <sys/types.h>
@@ -31,4 +30,3 @@ int main(void) {
     menu_run(interface_name);
     return EXIT_SUCCESS;
 }
-//############## LLM Generated Code Ends ################

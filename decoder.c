@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #define _DEFAULT_SOURCE
 
 #include "decoder.h"
@@ -363,4 +362,3 @@ void decoder_print_payload_summary(const layer4_result_t *l4_result, char *summa
         utils_hexdump(l4_result->payload, to_dump);
     }
 }
-//############## LLM Generated Code Ends ################

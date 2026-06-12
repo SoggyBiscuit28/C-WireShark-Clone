@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #define _DEFAULT_SOURCE
 
 #include "capture.h"
@@ -271,4 +270,3 @@ static void handle_sigint(int signum) {
         (void)write(STDOUT_FILENO, message, sizeof(message) - 1);
     }
 }
-//############## LLM Generated Code Ends ################

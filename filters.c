@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #include "filters.h"
 
 #include <stdio.h>
@@ -63,4 +62,3 @@ int prompt_capture_filter(char *filter_expr, size_t expr_len, char *description,
         return 1;
     }
 }
-//############## LLM Generated Code Ends ################

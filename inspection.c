@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #define _DEFAULT_SOURCE
 
 #include "inspection.h"
@@ -709,4 +708,3 @@ static void print_payload_section(const l4_detail_t *l4, size_t payload_offset) 
         printf("  ... and %zu more bytes\n", l4->payload_length - preview);
     }
 }
-//############## LLM Generated Code Ends ################

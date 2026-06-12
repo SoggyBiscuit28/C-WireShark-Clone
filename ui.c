@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #define _DEFAULT_SOURCE
 
 #include "ui.h"
@@ -85,4 +84,3 @@ int ui_select_interface(char interface_name[PCAP_BUF_SIZE]) {
     free_interface_list(alldevs);
     return 0;
 }
-//############## LLM Generated Code Ends ################

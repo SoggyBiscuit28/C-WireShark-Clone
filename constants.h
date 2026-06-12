@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #ifndef CSHARK_CONSTANTS_H
 #define CSHARK_CONSTANTS_H
 
@@ -7,4 +6,3 @@
 #define ETHERTYPE_QINQ 0x88A8
 
 #endif /* CSHARK_CONSTANTS_H */
-//############## LLM Generated Code Ends ################

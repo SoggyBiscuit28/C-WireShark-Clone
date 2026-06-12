@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #ifndef CSHARK_PROTOCOL_H
 #define CSHARK_PROTOCOL_H
 
@@ -10,4 +9,3 @@ typedef struct {
 } vlan_header_t;
 
 #endif /* CSHARK_PROTOCOL_H */
-//############## LLM Generated Code Ends ################

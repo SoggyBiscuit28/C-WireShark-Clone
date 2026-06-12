@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #define _DEFAULT_SOURCE
 
 #include "session.h"
@@ -164,4 +163,3 @@ const char *capture_session_filter(const capture_session_t *session) {
     }
     return session->filter_description;
 }
-//############## LLM Generated Code Ends ################

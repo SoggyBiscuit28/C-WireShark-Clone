@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #ifndef CSHARK_UTILS_H
 #define CSHARK_UTILS_H
 
@@ -35,4 +34,3 @@ void utils_tcp_compute_relative(uint8_t addr_version,
                                 int *has_relative_ack);
 
 #endif /* CSHARK_UTILS_H */
-//############## LLM Generated Code Ends ################

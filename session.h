@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #ifndef CSHARK_SESSION_H
 #define CSHARK_SESSION_H
 
@@ -50,4 +49,3 @@ const char *capture_session_interface(const capture_session_t *session);
 const char *capture_session_filter(const capture_session_t *session);
 
 #endif /* CSHARK_SESSION_H */
-//############## LLM Generated Code Ends ################

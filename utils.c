@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 #define _DEFAULT_SOURCE
 
 #include "utils.h"
@@ -457,4 +456,3 @@ void utils_tcp_compute_relative(uint8_t addr_version,
         }
     }
 }
-//############## LLM Generated Code Ends ################
